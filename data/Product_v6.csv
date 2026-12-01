@@ -1,0 +1,7 @@
+partNumber,description,status,unitOfMeasure,value
+P-1001,Steel bolt M8,ACTIVE,EA,0.35
+P-1002,Copper wire 2mm,INACTIVE,M,1.20
+P-1003,Plastic housing,ACTIVE,EA,4.75
+P-1004,LED module,INACTIVE,EA,12.90
+P-1005,Rubber seal,ACTIVE,EA,0.80
+P-1006,Aluminium frame,INACTIVE,EA,25.00

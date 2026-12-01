@@ -1,0 +1,6 @@
+organizationIdentifier,name,organizationType,city,country
+ORG-ACME,Acme Manufacturing,MANUFACTURER,Chicago,US
+ORG-GLOBEX,Globex Retail,RETAILER,Dallas,US
+ORG-INITECH,Initech Distribution,DISTRIBUTOR,Monterrey,MX
+ORG-UMBRELLA,Umbrella Supplies,SUPPLIER,Guadalajara,MX
+ORG-STARK,Stark Components,SUPPLIER,Zacatecas,MX
